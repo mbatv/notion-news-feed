@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:43:18.346112+00:00",
+  "generatedAt": "2026-12-05T23:47:11.516588+00:00",
   "items": [
     {
       "headline": "Ukraine offers fivefold reward points to military units for downing jet drones - The Kyiv Independent",
@@ -14,6 +14,13 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2FYUUNleGFGdVU5a3dTd2NiQktSR1lkX0o2QlFOdVJIa3lKMzlUd2dBd0hRVEZIVFVmaTZiRXVzLURtQ0dVRkZWVHl5ck8yLXhDQjF4akEyd3Jkbmc4NFJKQ2ZQY1F5NmpQc21rOHMxWTlISC1yZWVDRTlXLVJVdnJ4bFVlOTFvbjUxNzk1cmtyd3hQTnpUU3pFWktQaE8ya3A0VEVQc2R4VmVfQkhfOW9IZkw?oc=5",
       "pubDate": "Fri, 04 Dec 2026 16:11:26 GMT",
       "snippet": "Ukraine’s Ex Defense Chief Plans to Raise $1 Billion for Startup&nbsp;&nbsp;Bloomberg.com"
+    },
+    {
+      "headline": "EU Releases $1.9 Billion for Ukraine Drones, SAMP/T Air Defense - The Defense Post",
+      "source": "The Defense Post",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNVJRYmhQWTlLTEZJdFZuVDJwRW51NG5IbmFnUjh6WFpxd2NHUDR2cG5Vck5XdHJucHpMaDlScmF6Nk82ZEl1bkxtU1RzWElkdlBSN09UYkNsWHFBWVV1M3RDaHZfdnBFQ3BvMVNsUWrSAXZBVV95cUxQbkU4QjVaRnlUUFh4WjdqMUhEeV9LZy1LdmRmdmVxLTBHUXRzSDJoMkRjZUFFRE1NQTRLSVRDNWxXcFNQcEhBRXB1MURYN2x3djdYWEhjTlBGVU9GNS1hMDlWZkloejZUX0tyV3RETlBHT19pbkVR?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:08:55 GMT",
+      "snippet": "EU Releases $1.9 Billion for Ukraine Drones, SAMP/T Air Defense&nbsp;&nbsp;The Defense Post"
     },
     {
       "headline": "Defense Tech Startup Covenant Valued at $4 Billion - Bloomberg.com",
@@ -65,11 +72,11 @@
       "snippet": "Ukraine Presses EU for More Air Defenses, Funding to Expand Arms Production&nbsp;&nbsp;The Defense Post"
     },
     {
-      "headline": "Estonian Drone Maker Supplying Ukraine Targeted in Second Attack Attempt in Less Than a Month - UNITED24 Media",
+      "headline": "Ukraine Takes Robotic Military Logistics to the Water With Its First Amphibious Ground Robot Triton - UNITED24 Media",
       "source": "UNITED24 Media",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEp6Yy1VSTdMSmIxV2dyS0JUaEU3bkdxQTcwdVpSTjlwVkNSa0tuN05ESWxhT203NW4tOWRVa1VLMFE4VzRHb25pVVRNVm1jbFluS0dkQTNNZGRtTW9xaTZFQzNmbjk1N1I5VEJqcllBYUNoTG1kQXpVc3ltQmRqcjlkeWVoZDdvWVhoMmxhR1B0d1FIY1ZJSnhSM2tRVlV1V2NIcnpneE5tQXVuYkU2SFZCbnZXUWJBZF9CQmhLTFE1VDA1al83dU9MZw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 15:54:40 GMT",
-      "snippet": "Estonian Drone Maker Supplying Ukraine Targeted in Second Attack Attempt in Less Than a Month&nbsp;&nbsp;UNITED24 Media"
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWRlTXRWNjcxdGtoa3UzN1dTVENtRVlMSTcyQVlVRTlMRWNzV3BFTWVUZVBxUnVmbEpxajZxcEVtTmY0ZnlSZlBwM0dHcjdzRURTRnlWQkozSFdQaUdiVHprcHVqMV8zd3VHdktSTkxLaXAxMHMybWEyNWFnRlZSM0pGanYzUU9JbVFsMDQyNUNIb28tUkJHa0JRMDdMQ0RDTGNuczI5LVFuWl9aOGotNzZTaUNHYXhjUmlGdzJobGVQbXZWM1ZEUzlTSkhtbVA1VWZ0WFQ0U1R1NUd5?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:22:49 GMT",
+      "snippet": "Ukraine Takes Robotic Military Logistics to the Water With Its First Amphibious Ground Robot Triton&nbsp;&nbsp;UNITED24 Media"
     },
     {
       "headline": "Ukraine Unveils New FPV Drone Using Starlink for Satellite-Controlled Operations - UNITED24 Media",
@@ -84,13 +91,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlA5cUFHTnpYdi1UYWt4MTlkbWdSc2UzQWExd3phcWNOdDRUU3ZveXA0OE9oaHpTUUVuOVVXbDVWMlFfa1hkT09PU2JjUDloSnNSYmFwclF1NHZrNTlxZXJaazMyUFpScVdTYVRMUm9rU1dUWjVleXJUYWljVlJxRE5TQkllU3BXbEJlUE1GaVBJQ19CdjZpbG1UU3Fod1VWdV8xN1p2andiZFp0djN5M0lBSEdycmhEUy1sVWlYWWFQVE0?oc=5",
       "pubDate": "Mon, 30 Nov 2026 21:50:29 GMT",
       "snippet": "Ukraine Develops Silver Bullet Armored Vehicle Designed to Survive Drone Strikes&nbsp;&nbsp;UNITED24 Media"
-    },
-    {
-      "headline": "Ukrainian forces strike Russian oil facilities, defense industry plants, military airfields over past week - Ukrinform",
-      "source": "Ukrinform",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMkZjMGh3M2lZd2FvU0FOUTFjRUxFaTYzbWp2WEtqdjREQm9xQTRpcUhDcUhkTTFneTFiamtCc29JekEyR1UzbmZtWk9ESjR3eG1haEF4eGp5c3NGTk5KdDlYZ2lpYUxmNFk2ckNJUXVqTVI4SEJielJkU0U5c21Rd1ZZMnhXRGozY2xLX0J0d2dLR2haaUVrWmhWZVk1dUkxVl9yVk9ONXlKd0NkcnJJUk1rM3p6M1NjbDE3YllSZHM4a2YxaDUtSmZRdUtpTXl1UHJ1dDNPRmdkb3ZDNzRJLWtYZUFSSjk4SmfSAe8BQVVfeXFMTW1ZcnBDdFk1dmR3SkowaXRmTWM5bUU2aDlCMWFCZGJGTkN0MzJQZ1BEaUFscEhsMncxYS0xTWJVeHkzRVd6NExhaVR3SERyYmhFMV9oVGJBa2xGRklieGNoX0xfT1hvWGk3d2ZXLXNaYmgyR1BDOVR1b2lDRnFub0hrMjJ6a213ODlwMS1kSGVJVmdZeGI0Ri1TSnFvWkFoYmlXMl9uejcyZmRzZnVZTnhqREh3WVF2c2J0NU1kRExja1FMNDdOcFF5N1JDcFVrUlVZOGRfYldtUTRjNm5lNC14bmstUks2VndaZFlrNk0?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 11:39:00 GMT",
-      "snippet": "Ukrainian forces strike Russian oil facilities, defense industry plants, military airfields over past week&nbsp;&nbsp;Ukrinform"
     },
     {
       "headline": "British-Ukrainian Defense Tech Startup Pai Defence Raises $5M for Drone Detection System - Kyiv Post",
